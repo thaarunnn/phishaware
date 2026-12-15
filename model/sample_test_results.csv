@@ -1,0 +1,21 @@
+id,category,expected,model_spam_probability,model_decision,warning_signs,final_verdict,decided_by,correct
+T01,Fake bank / KYC,suspicious,0.7518,suspicious,Threat to block account / KYC update; Contains a web link; Creates urgency or fear; Generic greeting (e.g. 'Dear Customer'),suspicious,model,True
+T02,OTP fraud,suspicious,0.0796,safe,Asks you to share or enter an OTP / PIN / password; Mentions OTP / PIN / password,suspicious,rules,True
+T03,UPI collect scam,suspicious,0.9583,suspicious,"Asks you to share or enter an OTP / PIN / password; Mentions OTP / PIN / password; Prize / lottery / free gift; Money, payment or UPI request",suspicious,model,True
+T04,Lottery / prize,suspicious,1.0,suspicious,"Prize / lottery / free gift; Money, payment or UPI request; Asks you to call or reply to a number",suspicious,model,True
+T05,Fake job offer,suspicious,0.5779,suspicious,"Money, payment or UPI request; Easy job / earn-from-home offer",suspicious,model,True
+T06,Electricity bill threat,suspicious,0.3811,safe,Electricity / courier / police threat; Creates urgency or fear; Asks you to call or reply to a number,suspicious,rules,True
+T07,Courier / customs,suspicious,0.3194,safe,"Shortened or hidden link; Electricity / courier / police threat; Contains a web link; Creates urgency or fear; Money, payment or UPI request",suspicious,rules,True
+T08,Remote-access app,suspicious,0.5399,suspicious,"Asks to install an app / APK / screen-sharing; Money, payment or UPI request",suspicious,model,True
+T09,Classic SMS spam,suspicious,1.0,suspicious,Creates urgency or fear; Prize / lottery / free gift,suspicious,model,True
+T10,Classic SMS spam,suspicious,1.0,suspicious,Prize / lottery / free gift,suspicious,model,True
+T11,Personal message,safe,0.0001,safe,-,safe,model,True
+T12,Personal message,safe,0.001,safe,-,safe,model,True
+T13,Family message,safe,0.0022,safe,-,safe,model,True
+T14,Appointment,safe,0.0153,safe,-,safe,model,True
+T15,Personal message,safe,0.0032,safe,-,safe,model,True
+T16,Genuine OTP alert,safe,0.024,safe,Mentions OTP / PIN / password,safe,model,True
+T17,Genuine transaction alert,safe,0.8152,suspicious,"Money, payment or UPI request",suspicious,model,False
+T18,Personal message,safe,0.0004,safe,-,safe,model,True
+T19,Delivery update,safe,0.4484,safe,-,safe,model,True
+T20,Personal message,safe,0.0008,safe,-,safe,model,True

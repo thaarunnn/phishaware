@@ -1,0 +1,244 @@
+{
+  "project": "AI-Based Phishing Message Detection and Cyber Safety Awareness for Local Communities",
+  "dataset": "UCI SMS Spam Collection v.1 (Almeida & Gomez Hidalgo, 2011)",
+  "raw_counts": {
+    "ham": 4827,
+    "spam": 747
+  },
+  "after_dedup_counts": {
+    "ham": 4518,
+    "spam": 642
+  },
+  "n_train": 4128,
+  "n_test": 1032,
+  "best_params": {
+    "nb__alpha": 0.05,
+    "tfidf__min_df": 1,
+    "tfidf__ngram_range": [
+      1,
+      2
+    ]
+  },
+  "cv_best_f1_gridsearch": 0.9516880866042976,
+  "cv_accuracy_mean": 0.9883709736591092,
+  "cv_accuracy_std": 0.004640229994933698,
+  "cv_f1_mean": 0.9516880866042976,
+  "cv_f1_std": 0.020017155906624635,
+  "selected_model": "TF-IDF + Multinomial NB",
+  "test_metrics": {
+    "model": "TF-IDF + Multinomial NB",
+    "accuracy": 0.9854651162790697,
+    "precision": 0.959349593495935,
+    "recall": 0.921875,
+    "f1": 0.9402390438247012,
+    "roc_auc": 0.9918936670353983,
+    "brier": 0.010851744692738812,
+    "ece": 0.0075477315430273854,
+    "confusion_matrix": [
+      [
+        899,
+        5
+      ],
+      [
+        10,
+        118
+      ]
+    ]
+  },
+  "comparison_naive_bayes": {
+    "model": "TF-IDF + Multinomial NB",
+    "accuracy": 0.9854651162790697,
+    "precision": 0.959349593495935,
+    "recall": 0.921875,
+    "f1": 0.9402390438247012,
+    "roc_auc": 0.9918936670353983,
+    "brier": 0.010851744692738812,
+    "ece": 0.0075477315430273854,
+    "confusion_matrix": [
+      [
+        899,
+        5
+      ],
+      [
+        10,
+        118
+      ]
+    ]
+  },
+  "comparison_sigmoid_calibrated": {
+    "model": "TF-IDF + Multinomial NB + sigmoid calibration",
+    "accuracy": 0.9806201550387597,
+    "precision": 1.0,
+    "recall": 0.84375,
+    "f1": 0.9152542372881356,
+    "roc_auc": 0.991012168141593,
+    "brier": 0.01700318764745004,
+    "ece": 0.02092604819936089,
+    "confusion_matrix": [
+      [
+        904,
+        0
+      ],
+      [
+        20,
+        108
+      ]
+    ]
+  },
+  "reliability_table": [
+    {
+      "band": "0.00-0.10",
+      "messages": 892,
+      "mean_predicted_spam_prob": 0.0057195385120205,
+      "actual_spam_rate": 0.006726457399103139
+    },
+    {
+      "band": "0.10-0.35",
+      "messages": 14,
+      "mean_predicted_spam_prob": 0.19221868489314167,
+      "actual_spam_rate": 0.07142857142857142
+    },
+    {
+      "band": "0.35-0.65",
+      "messages": 8,
+      "mean_predicted_spam_prob": 0.525239993524233,
+      "actual_spam_rate": 0.625
+    },
+    {
+      "band": "0.65-0.90",
+      "messages": 7,
+      "mean_predicted_spam_prob": 0.815525191807373,
+      "actual_spam_rate": 0.8571428571428571
+    },
+    {
+      "band": "0.90-1.00",
+      "messages": 111,
+      "mean_predicted_spam_prob": 0.9969269372985708,
+      "actual_spam_rate": 0.990990990990991
+    }
+  ],
+  "vocabulary_size": 40689,
+  "top_spam_words": [
+    [
+      "claim",
+      7.202
+    ],
+    [
+      "prize",
+      7.076
+    ],
+    [
+      "nokia",
+      6.683
+    ],
+    [
+      "ppm",
+      6.537
+    ],
+    [
+      "guaranteed",
+      6.522
+    ],
+    [
+      "cs",
+      6.395
+    ],
+    [
+      "tone",
+      6.39
+    ],
+    [
+      "ringtone",
+      6.228
+    ],
+    [
+      "pobox",
+      6.195
+    ],
+    [
+      "awarded",
+      6.186
+    ],
+    [
+      "tones",
+      6.169
+    ],
+    [
+      "landline",
+      6.161
+    ],
+    [
+      "collection",
+      6.061
+    ],
+    [
+      "weekly",
+      6.02
+    ],
+    [
+      "entry",
+      5.992
+    ],
+    [
+      "valid",
+      5.987
+    ],
+    [
+      "attempt",
+      5.947
+    ],
+    [
+      "optout",
+      5.892
+    ],
+    [
+      "sae",
+      5.827
+    ],
+    [
+      "private",
+      5.818
+    ],
+    [
+      "bonus",
+      5.816
+    ],
+    [
+      "land",
+      5.786
+    ],
+    [
+      "expires",
+      5.76
+    ],
+    [
+      "poly",
+      5.732
+    ],
+    [
+      "gbp",
+      5.726
+    ]
+  ],
+  "risky_word_min_score": 1.5,
+  "threshold": 0.5,
+  "random_state": 42,
+  "training_time_seconds": 69.09,
+  "test_metrics_website_hybrid": {
+    "model": "Website decision (ML model + warning-sign rules)",
+    "accuracy": 0.9854651162790697,
+    "precision": 0.959349593495935,
+    "recall": 0.921875,
+    "f1": 0.9402390438247012,
+    "confusion_matrix": [
+      [
+        899,
+        5
+      ],
+      [
+        10,
+        118
+      ]
+    ]
+  }
+}
